@@ -22,6 +22,6 @@ class ManualCoordinates {
     // 'id-17': LatLng(-8.678056, 115.259722),
     'id-15': const LatLng(-8.676389, 115.261944),
     'id-16': const LatLng(-8.676902, 115.261730),
-    'id-17': const LatLng(-8.678793, 115.261249),
+    //'id-17': const LatLng(-8.678793, 115.261249),
   };
 }

@@ -29,7 +29,7 @@ class MapComponent extends StatelessWidget {
       children: [
         GoogleMap(
           onMapCreated: onMapCreated,
-          mapType: MapType.normal,
+          mapType: MapType.satellite,
           markers: markers,
           initialCameraPosition: CameraPosition(
             target: defaultCenter,

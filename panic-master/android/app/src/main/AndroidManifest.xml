@@ -106,7 +106,7 @@
         <!-- Google Maps API Key -->
         <meta-data 
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyBhEe5CVh4aj_NG_rBEuq9jWDVNagvSyY"/>
+            android:value="AIzaSyBJxq23g18odyoaGxG2WN9ZLl15336KKuQ"/>
 
         <!-- File Provider -->
         <provider
